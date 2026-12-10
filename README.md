@@ -307,16 +307,7 @@ bank-marketing-cloud-native-ml/
 
 *Note: The structure above is illustrative. Update it to reflect the actual files committed to this repository.*
 
-## 13. Team Members
-
-| Name | Student ID |
-|---|---|
-| Prabhakaran S | 2025aa05223 |
-| Raghavendra V | 2025aa05984 |
-| Nedunuri Satya Sai Prabhakara Kameswar | 2025aa05450 |
-| Amit Kumar | 2023ac05224 |
-
-## 14. Limitations and Future Enhancements
+## 13. Limitations and Future Enhancements
 
 Potential improvements include:
 
@@ -328,7 +319,7 @@ Potential improvements include:
 - Adding more detailed monitoring and alerting.
 - Evaluating model performance on new campaign data.
 
-## 15. Conclusion
+## 14. Conclusion
 
 This project demonstrates an end-to-end cloud-native machine learning application using AWS services.
 
@@ -337,7 +328,3 @@ It integrates data ingestion, preprocessing, exploratory data analysis, workflow
 The implementation demonstrates how cloud-native services can be combined to build an automated, scalable, and accessible machine learning solution for bank marketing campaign prediction.
 
 ---
-
-**Academic Project:** BITS Pilani – M.Tech AI & ML  
-**Course:** API Driven Cloud Native Solutions  
-**Group:** 29
