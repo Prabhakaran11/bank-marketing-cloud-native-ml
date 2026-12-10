@@ -1,0 +1,79 @@
+{
+  "prediction_success": {
+    "endpoint": "/predict",
+    "http_status": 200,
+    "request_description": "Customer with age 35, management job and balance 1500.",
+    "response": {
+      "prediction": "yes",
+      "deposit_probability": 0.5272
+    }
+  },
+  "health_check": {
+    "endpoint": "/health",
+    "http_status": 200,
+    "description": "Application health check completed successfully."
+  },
+  "summary": {
+    "endpoint": "/summary",
+    "http_status": 200,
+    "dataset_statistics": {
+      "total_records": 11162,
+      "total_columns": 17,
+      "missing_values": 0,
+      "duplicate_records": 0,
+      "target_distribution": {
+        "no": 5873,
+        "yes": 5289
+      }
+    }
+  },
+  "feature_importance": {
+    "endpoint": "/feature-importance",
+    "http_status": 200,
+    "ranking_method": "Mutual Information",
+    "top_features": [
+      {
+        "feature": "poutcome",
+        "importance": 0.07269178
+      },
+      {
+        "feature": "month",
+        "importance": 0.07229868
+      },
+      {
+        "feature": "contact",
+        "importance": 0.05009260
+      },
+      {
+        "feature": "housing",
+        "importance": 0.03022703
+      },
+      {
+        "feature": "age",
+        "importance": 0.02792344
+      }
+    ]
+  },
+  "job_analysis": {
+    "endpoint": "/job-analysis",
+    "http_status": 200,
+    "subscription_rates": {
+      "students": 74.72,
+      "retired": 66.32,
+      "blue-collar": 36.42
+    },
+    "unit": "percentage"
+  },
+  "invalid_prediction": {
+    "endpoint": "/predict",
+    "http_status": 400,
+    "response": {
+      "error": "Invalid numeric value for age"
+    }
+  },
+  "missing_required_fields": {
+    "endpoint": "/predict",
+    "http_status": 400,
+    "description": "Request rejected because required customer fields are missing."
+  }
+}
