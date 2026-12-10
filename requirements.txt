@@ -1,0 +1,12 @@
+# Bank Marketing Cloud Native ML Project
+# Python version: 3.12
+
+# Data processing and analysis
+pandas>=2.2,<3.0
+numpy>=1.26,<3.0
+
+# Machine Learning
+scikit-learn>=1.5,<2.0
+
+# AWS SDK (useful for local execution and testing)
+boto3>=1.35,<2.0
