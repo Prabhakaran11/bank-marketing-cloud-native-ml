@@ -1,0 +1,24 @@
+{
+    "Arn": "arn:aws:scheduler:ap-south-1:180294218717:schedule/default/bank-marketing-two-minute-schedule",
+    "GroupName": "default",
+    "Name": "bank-marketing-two-minute-schedule",
+    "ScheduleExpression": "rate(2 minutes)",
+    "Description": "Triggers Bank Marketing DataOps workflow every two minutes",
+    "ScheduleExpressionTimezone": "Asia/Calcutta",
+    "State": "DISABLED",
+    "CreationDate": "2026-12-07T00:53:31.730000+05:30",
+    "LastModificationDate": "2026-12-10T12:40:35.054000+05:30",
+    "Target": {
+        "Arn": "arn:aws:states:ap-south-1:180294218717:stateMachine:BankMarketingDataOpsWorkflow",
+        "RoleArn": "arn:aws:iam::180294218717:role/service-role/Amazon_EventBridge_Scheduler_SFN_956a40b558",
+        "RetryPolicy": {
+            "MaximumEventAgeInSeconds": 86400,
+            "MaximumRetryAttempts": 0
+        },
+        "Input": "{}"
+    },
+    "FlexibleTimeWindow": {
+        "Mode": "OFF"
+    },
+    "ActionAfterCompletion": "NONE"
+}
