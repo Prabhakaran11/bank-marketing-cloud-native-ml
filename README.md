@@ -277,6 +277,11 @@ bank-marketing-cloud-native-ml/
 │
 ├── README.md
 ├── requirements.txt
+├── .gitignore
+│
+├── api/
+│   ├── sample_requests.json
+│   └── sample_responses.json
 │
 ├── preprocessing/
 │   └── lambda_function.py
@@ -288,21 +293,34 @@ bank-marketing-cloud-native-ml/
 │   └── lambda_function.py
 │
 ├── ml/
-│   ├── train_model.py
-│   └── model_export.py
+│   └── train_model.py
 │
-├── api/
-│   ├── sample_requests.json
-│   └── sample_responses.json
+├── model/
+│   └── model.json
 │
-├── step-functions/
+├── lambda-config/
+│   ├── README.md
+│   ├── preprocessing-config.json
+│   ├── eda-config.json
+│   └── prediction-config.json
+│
+├── step-function/
+│   ├── README.md
 │   └── workflow-definition.json
 │
 ├── scheduler/
+│   ├── README.md
 │   └── scheduler-config.json
 │
-└── docs/
-    └── architecture.png
+├── docs/
+│   └── architecture.png
+│
+└── screenshots/
+    ├── s3-bucket.png
+    ├── step-functions-execution.png
+    ├── api-testing.png
+    ├── prediction-response.png
+    └── cloudwatch-dashboard.png
 ```
 
 *Note: The structure above is illustrative. Update it to reflect the actual files committed to this repository.*
