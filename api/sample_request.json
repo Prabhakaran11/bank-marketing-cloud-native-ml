@@ -1,0 +1,55 @@
+{
+  "base_url": "https://g7cad9jic8.execute-api.ap-south-1.amazonaws.com",
+  "requests": [
+    {
+      "name": "Health Check",
+      "method": "GET",
+      "endpoint": "/health",
+      "description": "Checks whether the prediction application is available."
+    },
+    {
+      "name": "Dataset Summary",
+      "method": "GET",
+      "endpoint": "/summary",
+      "description": "Retrieves dataset statistics and analytical information."
+    },
+    {
+      "name": "Feature Importance",
+      "method": "GET",
+      "endpoint": "/feature-importance",
+      "description": "Retrieves feature rankings based on mutual information."
+    },
+    {
+      "name": "Job Analysis",
+      "method": "GET",
+      "endpoint": "/job-analysis",
+      "description": "Retrieves term deposit subscription rates by job category."
+    },
+    {
+      "name": "Customer Prediction",
+      "method": "POST",
+      "endpoint": "/predict",
+      "description": "Predicts whether a customer is likely to subscribe to a term deposit.",
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "body": {
+        "age": 35,
+        "job": "management",
+        "marital": "married",
+        "education": "tertiary",
+        "default": "no",
+        "balance": 1500,
+        "housing": "yes",
+        "loan": "no",
+        "contact": "cellular",
+        "day": 15,
+        "month": "may",
+        "campaign": 2,
+        "pdays": -1,
+        "previous": 0,
+        "poutcome": "unknown"
+      }
+    }
+  ]
+}
